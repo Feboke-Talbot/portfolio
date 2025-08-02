@@ -1,0 +1,126 @@
+h2 {
+    color: white;
+    font-size: 30px;
+}
+p {
+    font-size: 18px;
+    font-family: montserrat;
+    font-weight: 200;
+}
+.flex-container {
+    display: flex;
+	justify-content: space-around;
+	flex-wrap: wrap;
+}	
+.mydivname {
+	flex: 0 0 30%;
+	box-sizing: border-box;
+	margin: 1%;
+	background-color: white;
+	border-radius: 8px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+	transition: transform 0.2s ease-in-out;
+	padding: 15px;
+	margin-bottom: 50px;
+}
+.mydivname:hover {
+	transform: translateY(-5px);
+}
+.mydivname h2{
+	color: black;
+}
+@media (max-width: 768px) {
+	.mydivname {
+		flex: 0 0 100%;
+	}
+}
+
+.about-us {
+	flex: 0 0 48%;
+	box-sizing: border-box;
+	margin: 1%;
+}	
+.header-container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.footer-name {
+    text-align:center;
+	color: black;
+}
+
+
+/* HERO SECTION */
+.hero {
+	background-color: rgb(21, 22, 22);
+	color: white;
+	padding: 100px 20px; 
+	text-align: center;
+}
+.hero-content {
+	max-width: 800px;
+	margin: auto;
+}
+.hero h1 {
+	font-size: 50px;
+	margin-bottom: 20px;
+}
+.hero p {
+	font-size: 20px;
+	margin-bottom: 25px;
+}
+.cta-button {
+	background-color: rgb(45, 56, 150);
+	color: white;
+	padding: 15px 30px;
+	font-size: 18px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	text-decoration: none;
+}
+.cta-button:hover {
+	background-color: rgb(36, 25, 77);
+}
+.flex-container {
+	background-color: rgb(223, 218, 218);
+}
+.about-us {
+	padding-top: 50px;
+	padding-left: 5px;
+	padding-bottom: 50px;
+	flex: 1 1 48px;
+	box-sizing: border-box;
+	margin: 1%;
+}
+@media (max-width: 768px) {
+	.about-us {
+		flex: 0 0 100%;
+		text-align: center;
+	}
+
+	.about-us img {
+		max-width: 100%;
+		height: auto;
+	}
+}
+
+nav a {
+	color: rgb(20, 20, 20);
+	text-decoration: none;
+	padding: 18px 15px;
+	border-radius: 5px;
+	transition: background-color 0.3s ease;
+}
+nav a:hover { 
+	text-decoration: underline;
+}
+.header-container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 20px;
+	background-color: #e2dede;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) ;
+}
